@@ -1,0 +1,59 @@
+semester,course_code,course_name,category
+1,CS111,Programming Fundamentals,Computing Core
+1,CS111L,Programming Fundamentals Lab,Computing Core
+1,HU115,Pakistan Studies,General Education
+1,FQ100,Fehm-e-Quran I,General Education
+1,PH111L,Applied Physics Lab,General Education
+1,CS181,Application of Information and Communication Technologies,General Education
+1,EL170,Functional English,General Education
+1,CS181L,Application of Information and Communication Technologies Lab,General Education
+1,PH111,Applied Physics,General Education
+2,EL271,Expository Writing,General Education
+2,CS112,Object Oriented Programming,Computing Core
+2,CS112L,Object Oriented Programming Lab,Computing Core
+2,EE123,Digital Logic Design,Computing Core
+2,EE123L,Digital Logic Design Lab,Computing Core
+2,FQ101,Fehm-e-Quran II,General Education
+2,MA216,Discrete Structures,General Education
+2,HU411,Civics and Community Engagement,General Education
+2,BA152,Introduction to Management,General Education
+3,MA301,Probability and Statistics,Math & Supporting
+3,MA110,Calculus and Analytic Geometry,General Education
+3,CS226,Computer Organization and Assembly Language,Computing Core
+3,HU124,Islamic Studies & Ethics,General Education
+3,CS216L,Data Structures Lab,Computing Core
+3,CS216,Data Structures,Computing Core
+3,CS226L,Computer Organization and Assembly Language Lab,Computing Core
+4,CS227L,Computer Architecture Lab,Domain Core
+4,CS230L,Database Systems Lab,Computing Core
+4,CS230,Database Systems,Computing Core
+4,CS228L,Operating Systems Lab,Computing Core
+4,CS228,Operating Systems,Computing Core
+4,CS227,Computer Architecture,Domain Core
+4,MA105,Multivariable Calculus,Math & Supporting
+5,CS363,Computer Networks,Computing Core
+5,CS363L,Computer Networks Lab,Computing Core
+5,CS372L,HCI & Computer Graphics Lab,Domain Core
+5,CS372,HCI & Computer Graphics,Domain Core
+5,MA201,Linear Algebra,Math & Supporting
+5,CS305,Software Engineering,Computing Core
+5,CS333,Theory of Automata,Domain Core
+6,EL400,Technical and Business Writing,Math & Supporting
+6,CS332,Design and Analysis of Algorithms,Computing Core
+6,CS491,Final Year Project I,Computing Core
+6,CS344L,Artificial Intelligence Lab,Computing Core
+6,CS344,Artificial Intelligence,Computing Core
+6,CS315L,Information Security Lab,Computing Core
+6,CS315,Information Security,Computing Core
+6,HU405,Ideology and Constitution of Pakistan,General Education
+7,CS492,Final Year Project II,Computing Core
+7,BA353,Entrepreneurship,General Education
+7,CS470,Professional Practices,General Education
+7,CS430,Advanced Database Management Systems,Domain Core
+7,MK101,Principles of Marketing,Elective Supporting
+7,CS430L,Advanced Database Management Systems Lab,Domain Core
+8,CS493,Final Year Project III,Computing Core
+8,CS426L,Parallel and Distributed Computing Lab,Domain Core
+8,CS426,Parallel and Distributed Computing,Domain Core
+8,CS434L,Compiler Construction Lab,Domain Core
+8,CS434,Compiler Construction,Domain Core

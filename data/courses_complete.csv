@@ -1,0 +1,90 @@
+course_code,course_name,prerequisites,credit_structure,credits,difficulty,category,semester_offered,description
+CS111,Programming Fundamentals,,3-0-3,4,3,Computing Core,1,"Introduction to programming concepts, algorithms, and problem-solving using a high-level programming language. Covers variables, data types, control structures, functions, and basic I/O operations."
+CS111L,Programming Fundamentals Lab,CS111,0-1-1,1,3,Computing Core,1,Hands-on practice of programming concepts through lab exercises and projects.
+CS112,Object Oriented Programming,"CS111, CS111L",3-0-3,4,4,Computing Core,2,"Introduction to object-oriented programming paradigm. Covers classes, objects, inheritance, polymorphism, encapsulation, and abstraction using modern OOP languages."
+CS112L,Object Oriented Programming Lab,"CS111, CS111L",0-1-1,1,4,Computing Core,2,Laboratory sessions for implementing OOP concepts and developing object-oriented applications.
+EE123,Digital Logic Design,,2-0-2,3,4,Computing Core,2,"Fundamentals of digital logic design including Boolean algebra, combinational and sequential circuits, logic gates, flip-flops, counters, and registers."
+EE123L,Digital Logic Design Lab,,0-1-1,1,4,Computing Core,2,Practical implementation of digital logic circuits using hardware and simulation tools.
+CS230,Database Systems,,3-0-3,4,4,Computing Core,4,"Introduction to database management systems, relational model, SQL, normalization, database design, transactions, and concurrency control."
+CS230L,Database Systems Lab,,0-1-1,1,4,Computing Core,4,"Hands-on experience with database creation, querying, and management using industry-standard DBMS."
+CS216,Data Structures,"CS112, CS112L",3-0-3,4,5,Computing Core,3,"Study of fundamental data structures including arrays, linked lists, stacks, queues, trees, graphs, hash tables, and their algorithms. Analysis of time and space complexity."
+CS216L,Data Structures Lab,"CS112, CS112L",0-1-1,1,5,Computing Core,3,Implementation and analysis of various data structures through programming assignments.
+CS315,Information Security,,2-0-2,3,3,Computing Core,6,"Principles of information security including cryptography, authentication, access control, network security, and security protocols."
+CS315L,Information Security Lab,,0-1-1,1,3,Computing Core,6,Practical exercises in implementing security mechanisms and analyzing vulnerabilities.
+CS363,Computer Networks,,2-0-2,3,4,Computing Core,5,"Fundamentals of computer networks covering OSI model, TCP/IP protocol suite, network topologies, routing, switching, and network protocols."
+CS363L,Computer Networks Lab,,0-1-1,1,4,Computing Core,5,"Network configuration, simulation, and analysis using tools like Packet Tracer and Wireshark."
+CS226,Computer Organization and Assembly Language,"EE123, EE123L",2-0-2,3,5,Computing Core,3,"Computer organization concepts including CPU architecture, memory hierarchy, instruction set architecture, and assembly language programming."
+CS226L,Computer Organization and Assembly Language Lab,"EE123, EE123L",0-1-1,1,5,Computing Core,3,Assembly language programming and computer architecture simulation.
+CS228,Operating Systems,,2-0-2,3,5,Computing Core,4,"Operating system concepts including process management, memory management, file systems, scheduling algorithms, deadlock, and concurrency."
+CS228L,Operating Systems Lab,,0-1-1,1,5,Computing Core,4,Implementation of OS concepts through shell scripting and system programming.
+CS332,Design and Analysis of Algorithms,"CS216, CS216L",3-0-3,3,5,Computing Core,6,"Algorithm design techniques including divide and conquer, greedy algorithms, dynamic programming, backtracking. Analysis of algorithm complexity and NP-completeness."
+CS344,Artificial Intelligence,,2-0-2,3,4,Computing Core,6,"Introduction to AI concepts including search algorithms, knowledge representation, logic, machine learning basics, and intelligent agents."
+CS344L,Artificial Intelligence Lab,,0-1-1,1,4,Computing Core,6,Implementation of AI algorithms and development of intelligent systems.
+CS305,Software Engineering,,3-0-3,3,4,Computing Core,5,"Software development life cycle, requirements engineering, software design patterns, testing methodologies, project management, and agile practices."
+CS491,Final Year Project I,List A,0-1-1,1,5,Computing Core,6,"First phase of final year project including problem identification, literature review, and initial design."
+CS492,Final Year Project II,CS491,0-2-2,2,5,Computing Core,7,Implementation and development phase of the final year project.
+CS493,Final Year Project III,CS492,0-3-3,3,5,Computing Core,8,"Final phase including testing, documentation, and presentation of the completed project."
+CS333,Theory of Automata,,3-0-3,3,5,Domain Core,5,"Formal languages, finite automata, regular expressions, context-free grammars, pushdown automata, and Turing machines."
+CS430,Advanced Database Management Systems,"CS230, CS230L",2-0-2,3,4,Domain Core,7,"Advanced database concepts including distributed databases, NoSQL databases, data warehousing, OLAP, and database optimization."
+CS430L,Advanced Database Management Systems Lab,"CS230, CS230L",0-1-1,1,4,Domain Core,7,Hands-on experience with advanced database systems and big data technologies.
+CS426,Parallel and Distributed Computing,"CS228, CS228L",2-0-2,3,5,Domain Core,8,"Principles of parallel and distributed computing, parallel algorithms, distributed systems architecture, and cloud computing."
+CS426L,Parallel and Distributed Computing Lab,"CS228, CS228L",0-1-1,1,5,Domain Core,8,Implementation of parallel algorithms and distributed applications.
+CS434,Compiler Construction,CS333,2-0-2,3,5,Domain Core,8,"Compiler design principles including lexical analysis, parsing, semantic analysis, code generation, and optimization."
+CS434L,Compiler Construction Lab,CS333,0-1-1,1,5,Domain Core,8,Building a compiler for a subset of a programming language.
+CS227,Computer Architecture,"CS226, CS226L",2-0-2,3,5,Domain Core,4,"Advanced computer architecture concepts including pipelining, cache memory, virtual memory, and multiprocessor systems."
+CS227L,Computer Architecture Lab,"CS226, CS226L",0-1-1,1,5,Domain Core,4,Simulation and analysis of computer architecture components.
+CS372,HCI & Computer Graphics,,2-0-2,3,4,Domain Core,5,"Human-computer interaction principles, user interface design, and computer graphics fundamentals including 2D/3D graphics and visualization."
+CS372L,HCI & Computer Graphics Lab,,0-1-1,1,4,Domain Core,5,Development of interactive applications and graphics programming.
+CS284,Visual Programming,,2-0-2,3,3,Domain Elective,Various,"GUI application development using visual programming tools and frameworks like .NET, WPF, or JavaFX."
+CS284L,Visual Programming Lab,,0-1-1,1,3,Domain Elective,Various,Creating desktop applications with graphical user interfaces.
+CS281,Mobile Computing,,2-0-2,3,3,Domain Elective,Various,"Mobile application development for iOS and Android platforms, mobile UI/UX design, and mobile app architecture."
+CS281L,Mobile Computing Lab,,0-1-1,1,3,Domain Elective,Various,Building native and cross-platform mobile applications.
+CS301,Full Stack Web Development,,2-0-2,3,3,Domain Elective,Various,"Complete web development stack including front-end (HTML, CSS, JavaScript, React) and back-end (Node.js, databases) technologies."
+CS301L,Full Stack Web Development Lab,,0-1-1,1,3,Domain Elective,Various,Building full-stack web applications from scratch.
+CS485,Fundamentals of Quantum Communication,,2-0-2,3,4,Domain Elective,Various,"Introduction to quantum communication, quantum cryptography, and quantum information theory."
+CS485L,Fundamentals of Quantum Communication Lab,,0-1-1,1,4,Domain Elective,Various,Simulations and experiments in quantum communication protocols.
+CS384,Quantum Computing,,2-0-2,3,4,Domain Elective,Various,"Quantum computing fundamentals, quantum algorithms, quantum gates, and quantum programming."
+CS384L,Quantum Computing Lab,,0-1-1,1,4,Domain Elective,Various,Programming quantum computers using frameworks like Qiskit.
+CS344,Digital Image Processing,,2-0-2,3,3,Domain Elective,Various,"Image processing techniques including filtering, enhancement, segmentation, feature extraction, and image compression."
+CS344L,Digital Image Processing Lab,,0-1-1,1,3,Domain Elective,Various,Implementation of image processing algorithms using Python/MATLAB.
+CS402,Data Science,,2-0-2,3,4,Domain Elective,Various,"Data science fundamentals including data collection, cleaning, analysis, visualization, and statistical modeling."
+CS402L,Data Science Lab,,0-1-1,1,4,Domain Elective,Various,"Data analysis projects using Python, pandas, and scikit-learn."
+MA105,Multivariable Calculus,MA110,3-0-3,3,4,Math & Supporting,4,"Calculus of functions of several variables, partial derivatives, multiple integrals, vector calculus, and applications."
+MA201,Linear Algebra,,3-0-3,3,4,Math & Supporting,5,"Vector spaces, matrices, linear transformations, eigenvalues, eigenvectors, and applications in computer science."
+MA301,Probability and Statistics,,3-0-3,3,4,Math & Supporting,3,"Probability theory, random variables, probability distributions, statistical inference, hypothesis testing, and regression analysis."
+EL400,Technical and Business Writing,,3-0-3,3,2,Math & Supporting,6,"Professional writing skills for technical documentation, business communication, reports, proposals, and presentations."
+MK101,Principles of Marketing,,3-0-3,3,2,Elective Supporting,7,"Marketing fundamentals, market analysis, consumer behavior, marketing strategies, and digital marketing."
+CS181,Application of Information and Communication Technologies,,2-0-2,3,2,General Education,1,"Introduction to computing, internet, MS Office applications, and information literacy."
+CS181L,Application of Information and Communication Technologies Lab,,0-1-1,1,2,General Education,1,Hands-on practice with office productivity tools and internet technologies.
+EL170,Functional English,,3-0-3,3,2,General Education,1,"English language skills focusing on reading, writing, speaking, and listening for academic and professional contexts."
+EL271,Expository Writing,EL170,3-0-3,3,2,General Education,2,"Advanced writing skills including essay writing, argumentation, research writing, and critical analysis."
+MA216,Discrete Structures,,3-0-3,3,3,General Education,2,"Mathematical foundations for computer science including logic, sets, relations, functions, combinatorics, and graph theory."
+MA110,Calculus and Analytic Geometry,,3-0-3,3,3,General Education,3,"Differential and integral calculus, limits, continuity, derivatives, and applications."
+HU124,Islamic Studies & Ethics,,2-0-2,2,2,General Education,3,"Islamic teachings, ethics, and moral values in contemporary context."
+HU405,Ideology and Constitution of Pakistan,,2-0-2,2,2,General Education,6,"Pakistan's ideology, constitutional development, and political system."
+BA152,Introduction to Management,,2-0-2,2,2,General Education,2,"Management principles, organizational behavior, planning, organizing, leading, and controlling."
+PH111,Applied Physics,,2-0-2,3,3,General Education,1,"Fundamentals of mechanics, electricity, magnetism, and modern physics with computing applications."
+PH111L,Applied Physics Lab,,0-1-1,1,3,General Education,1,Physics experiments and measurements relevant to computing.
+CS470,Professional Practices,,2-0-2,2,2,General Education,7,"Professional ethics, intellectual property rights, computing standards, and career development."
+HU411,Civics and Community Engagement,,2-0-2,2,2,General Education,2,"Citizenship, civic responsibilities, community service, and social engagement."
+BA353,Entrepreneurship,,2-0-2,2,2,General Education,7,"Entrepreneurship fundamentals, business planning, startup development, and innovation management."
+HU115,Pakistan Studies,,2-0-2,2,2,General Education,1,"History, geography, culture, and socio-economic development of Pakistan."
+FQ100,Fehm-e-Quran I,,0-1-1,1,1,General Education,1,Understanding and interpretation of selected chapters from the Holy Quran.
+FQ101,Fehm-e-Quran II,FQ100,0-1-1,1,1,General Education,2,Continued study of Quranic teachings and their application in daily life.
+CS490,Internship,,3-0-3,3,3,Internship,Summer,Professional work experience in industry or research organization (6-8 weeks supervised internship).
+CSXXX,Big Data Analytics,,2-0-2,3,4,Domain Elective,Various,"Big data processing frameworks (Hadoop, Spark), data analytics, and distributed data processing."
+CSXXXL,Big Data Analytics Lab,,0-1-1,1,4,Domain Elective,Various,Hands-on experience with big data tools and analytics platforms.
+CSXXX,Natural Language Processing,,2-0-2,3,4,Domain Elective,Various,"NLP fundamentals, text processing, language models, sentiment analysis, and NLP applications."
+CSXXXL,Natural Language Processing Lab,,0-1-1,1,4,Domain Elective,Various,Implementation of NLP algorithms and development of language processing applications.
+CSXXX,Computer Vision,,2-0-2,3,4,Domain Elective,Various,"Computer vision techniques including object detection, recognition, tracking, and deep learning for vision."
+CSXXXL,Computer Vision Lab,,0-1-1,1,4,Domain Elective,Various,Building computer vision applications using OpenCV and deep learning frameworks.
+CSXXX,Data Mining,,2-0-2,3,4,Domain Elective,Various,"Data mining techniques, pattern discovery, clustering, classification, and association rules."
+CSXXXL,Data Mining Lab,,0-1-1,1,4,Domain Elective,Various,Practical data mining projects using tools like Weka and Python libraries.
+CSXXX,Deep Learning,,2-0-2,3,4,Domain Elective,Various,"Deep neural networks, CNNs, RNNs, transformers, and deep learning frameworks (TensorFlow, PyTorch)."
+CSXXXL,Deep Learning Lab,,0-1-1,1,4,Domain Elective,Various,Building and training deep learning models for various applications.
+CSXXX,Machine Learning,,2-0-2,3,4,Domain Elective,Various,"Machine learning algorithms, supervised and unsupervised learning, model evaluation, and ML applications."
+CSXXXL,Machine Learning Lab,,0-1-1,1,4,Domain Elective,Various,Implementation of ML algorithms and developing predictive models.
+CSXXX,Blockchain,,2-0-2,3,3,Domain Elective,Various,"Blockchain technology, cryptocurrencies, smart contracts, and distributed ledger systems."
+CSXXXL,Blockchain Lab,,0-1-1,1,3,Domain Elective,Various,Developing blockchain applications and smart contracts.
+CSXXX,MLOps,,2-0-2,3,4,Domain Elective,Various,"ML operations, model deployment, CI/CD for ML, monitoring, and production ML systems."
+CSXXXL,MLOps Lab,,0-1-1,1,4,Domain Elective,Various,Deploying and managing machine learning models in production.
